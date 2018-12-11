@@ -10,4 +10,4 @@ Bloberator takes one argument which is an input file:
 
 `bloberator input.in`      
 
-Check [here]() for an example input file. 
+Check [here](https://github.com/explodingdinosaurs/bloberator/wiki/Example-Input-File) for an example input file. 
