@@ -7,5 +7,6 @@ B.pdb         # pdb filename of protein with linker attached to NTER
 60            # Rotation angle 3 spacing (deg)  
 2.0           # Overlap cutoff parameter (A)  
 1000          # Number of unique coords kept in memory  
-1             # Number of experimental constraints  
-50 200 20 1   # atom_index1, atom_index2, distance, tolerance  
+2             # Number of experimental constraints  
+50 200 20 1   # atom_index1, atom_index2, distance, tolerance    
+421 135 12 4   # atom_index1, atom_index2, distance, tolerance    
