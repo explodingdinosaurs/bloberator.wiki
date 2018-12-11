@@ -10,4 +10,4 @@ Bloberator takes one argument which is a configuration file:
 
 `bloberator input.in`      
 
-Check [here](https://github.com/explodingdinosaurs/bloberator/wiki/Example-Input-File) for an example configuration file. 
+Check [here](https://github.com/explodingdinosaurs/bloberator/wiki/Example-Configuration-File) for an example configuration file. 
