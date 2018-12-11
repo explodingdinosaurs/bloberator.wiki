@@ -6,8 +6,8 @@ Once you have bloberator.f90 and md_mod.f90, you can compile it with:
 
 `gfortran -o bloberator md_mod.f90 bloberator.f90`
 
-Bloberator takes one argument which is an input file:
+Bloberator takes one argument which is a configuration file:
 
 `bloberator input.in`      
 
-Check [here](https://github.com/explodingdinosaurs/bloberator/wiki/Example-Input-File) for an example input file. 
+Check [here](https://github.com/explodingdinosaurs/bloberator/wiki/Example-Input-File) for an example configuration file. 
