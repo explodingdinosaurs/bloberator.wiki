@@ -2,7 +2,7 @@ A.pdb         # pdb filename of protein with linker attached to CTER
 B.pdb         # pdb filename of protein with linker attached to NTER  
 20.0          # Maximum linker length (A)  
 2.0           # Grid spacing (A)  
-0             # Rotation angle 1 spacing (deg)  
+60             # Rotation angle 1 spacing (deg)  
 60            # Rotation angle 2 spacing (deg)  
 60            # Rotation angle 3 spacing (deg)  
 2.0           # Overlap cutoff parameter (A)  
