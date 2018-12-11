@@ -1,5 +1,5 @@
 A.pdb         # pdb filename of protein with linker attached to CTER   
-X-capped.pdb  # pdb filename of protein with linker attached to NTER  
+B.pdb         # pdb filename of protein with linker attached to NTER  
 20.0          # Maximum linker length (A)  
 2.0           # Grid spacing (A)  
 0             # Rotation angle 1 spacing (deg)  
